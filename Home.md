@@ -3,7 +3,7 @@
 
 Включаем GitGUI, выбираем Clone Existing Repository - скачать существующий репозиторий.
 
-Source location - https://github.com/mex3/fizmat-v
+Source location - https://github.com/mex3/fizmat
 Target directory - папка, в которую вы хотите склонировать проект
 
 После нажатия кнопки Clone оно скачивается (клонируется), и можно изменять файлы локально любым привычным способом.
